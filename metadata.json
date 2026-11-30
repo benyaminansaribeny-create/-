@@ -1,0 +1,6 @@
+{
+  "name": "دستیار مطالعه حقوق",
+  "description": "وب‌اپلیکیشن آموزش، مرور و آزمون اصطلاحات پایه حقوق مدنی ویژه دانشجویان ترم اول رشته حقوق در ایران",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
